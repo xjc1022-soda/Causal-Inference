@@ -1,7 +1,7 @@
 # Causal-Inference
 ```
-This repository for Summer research with Dr. Luquan Yu.   
-The topic is Causal Inference for treatment effect with Deep Learning Alogrithms
+This repository for Summer research with Dr. Lequan Yu.   
+The topic is Causal Inference for treatment effect with Deep Learning Algorithms
 ```
 🔧 Skills Involved  
 
